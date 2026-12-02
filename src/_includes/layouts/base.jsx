@@ -41,8 +41,8 @@ export default async function ({
 
       {templateClass === 'home' && (
         <section class='CompanyIntro'>
-          <p class='CompanyIntro__tagline'>Intelligent Capital Legibility for Acquiring Small Business Assets to Build Next-Gen Companies.</p>
-          <p class='SubIntro_text'>Pre-to-post accounting and financial services for small business acquisitions</p>
+          <p class='CompanyIntro__tagline'>Reprogramming the Real Economy to be Intelligently Resilient</p>
+          <p class='SubIntro_text'>Intelligence for critical tradecraft, from within critical trandecraft</p>
 
 
           <br />
@@ -50,29 +50,8 @@ export default async function ({
           <details class='CompanyIntro__more'>
             <summary>Read more about us...</summary>
             <div>
-              <p>We are a team of finance professionals and CPAs helping people build wealth and local businesses</p>
-              <br></br>
-              <p>Meet the Team</p>
-
-              <p>Brian Oduor, President <br />
-              <a href="https://www.linkedin.com/in/brianoduor/" target="_blank" rel="noopener noreferrer">LinkedIn</a> 
-              <br />
-              <br />
+              <p>Coming soon...</p>
               
-              <p>Our Accounting and CPA Partners - we partner with the best CPA and Accountants to deliver solid results</p>
-              <br />
-              Melissa Oduor, CPA
-              <a href="https://www.linkedin.com/in/melissa-o-cpa-fcfo/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <br />
-              RJ Ewing, Accounting
-              <a href="https://www.linkedin.com/in/ewingrj/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <br />
-              </p>
-              
-              <p>There's $5T+ in small business assets that need to transition in the next decade. There's not enough competent and thorough financial services to cater to the unique needs of each business - be it QoE, Valuation, Accounting or Strategic Finance. We are an intelligence-native CFO service company that helps businesseses and entreprenuers in the acquisition and transition processes. All at the speed of trust. </p>
-
-              
-
             </div>
           </details>
         </section>
